@@ -22,3 +22,13 @@ https://github.com/ShangtongZhang/reinforcement-learning-an-introduction
 
 https://github.com/stevezheng23/mrc_tf
 
+## pydial
+
+`git clone https://bitbucket.org/dialoguesystems/pydial.git`
+
+PyDial: the CUED Python Statistical Dialog System
+
+http://www.camdial.org/pydial/Docs/
+
+
+
