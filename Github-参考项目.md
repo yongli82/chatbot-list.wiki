@@ -7,4 +7,18 @@
 [https://github.com/guanlinchao/bert-dst](https://github.com/guanlinchao/bert-dst)
 
 
-## 
+## ChineseNER
+
+> A neural network model for Chinese named entity recognition
+
+[https://github.com/zjy-ucas/ChineseNER](https://github.com/zjy-ucas/ChineseNER)
+
+## reinforcement-learning-an-introduction
+
+https://github.com/ShangtongZhang/reinforcement-learning-an-introduction
+
+
+## Machine Reading Comprehension (MRC)
+
+https://github.com/stevezheng23/mrc_tf
+
